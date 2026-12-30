@@ -17,6 +17,10 @@ Pokémon Afro Samurai is route stop 18 in Pokemon MuseAi Community by Git-FED. N
 
 <p align="center">
   <img src="assets/cover.svg" alt="Pokémon Afro Samurai cover: Afro, Number One headband." width="960">
+
+## Gallery
+
+![Pokémon Afro Samurai gallery card](assets/gallery.svg)
 </p>
 
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
